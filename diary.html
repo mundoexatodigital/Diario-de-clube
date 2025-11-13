@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meu Diário — Diário de Clube</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header app-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Diário de Clube</a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="index.html"><i class="fas fa-home"></i> Início</a>
+        <a href="diary.html" class="active"><i class="fas fa-book"></i> Meu Diário</a>
+        <a href="club.html"><i class="fas fa-users"></i> Gerenciar Clube</a>
+        <button class="btn primary" id="loginBtn"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-shell container">
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <button class="btn primary full" id="newEntry">+ Nova Entrada</button>
+      </div>
+
+      <div class="sidebar-section">
+        <input type="search" placeholder="Buscar por título, tag ou conteúdo" class="search" id="searchDiary" />
+      </div>
+
+      <div class="sidebar-section">
+        <h4>Filtros</h4>
+        <div class="filters">
+          <button class="btn outline small" data-filter="all">Todas</button>
+          <button class="btn outline small" data-filter="provas">Provas</button>
+          <button class="btn outline small" data-filter="projetos">Projetos</button>
+          <button class="btn outline small" data-filter="lembretes">Lembretes</button>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h4>Operações</h4>
+        <button class="btn outline" data-action="backup-manual">Exportar Backup</button>
+        <button class="btn outline" id="importBackupBtn">Importar Backup (arquivo)</button>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="content-head">
+        <h1>Meu Diário</h1>
+        <p class="muted">Registre anotações, lembretes, provas e cronogramas. Anexos e tags suportados.</p>
+      </div>
+
+      <div id="entriesContainer" class="entries">
+        <!-- renderizado por scripts.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Diário de Clube</strong>
+        <p>Plataforma acadêmica para gestão de estudantes e clubes.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html#features">Recursos</a>
+        <a href="club.html">Clubes</a>
+        <a href="index.html#backup">Backups</a>
+      </nav>
+      <small>© 2025 Instituição • Todos os direitos reservados</small>
+    </div>
+  </footer>
+
+  <!-- Login Modal (simples) -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Fechar">&times;</button>
+      <h3 id="modalTitle">Entrar na Plataforma</h3>
+      <form class="login-form" id="loginForm">
+        <label>RA
+          <input type="text" name="ra" placeholder="Digite seu RA" required />
+        </label>
+        <label>Data de Nascimento
+          <input type="date" name="dob" />
+        </label>
+        <label>Senha
+          <input type="password" name="password" placeholder="Senha (opcional)" />
+        </label>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Entrar</button>
+          <button class="btn outline" type="button" id="forgot">Esqueci</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- backup import helper -->
+  <input id="backupImportInput" type="file" accept="application/json" style="display:none" />
+
+  <script src="scripts.js"></script>
+  <script>
+    document.getElementById('importBackupBtn')?.addEventListener('click', ()=> document.getElementById('backupImportInput').click());
+    document.getElementById('backupImportInput')?.addEventListener('change', (e)=> { const f = e.target.files?.[0]; if (f) window.KKutils.importBackupFile(f); e.target.value=''; });
+    // filters (basic)
+    document.querySelectorAll('.filters button')?.forEach(b => b.addEventListener('click', (ev) => {
+      document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));
+      ev.currentTarget.classList.add('active');
+      const filter = ev.currentTarget.dataset.filter;
+      document.getElementById('searchDiary').value = filter === 'all' ? '' : filter;
+      document.getElementById('searchDiary').dispatchEvent(new Event('input'));
+    }));
+  </script>
+</body>
+</html>

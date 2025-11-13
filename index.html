@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma Acadêmica — Diário de Clube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Diário de Clube</a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="index.html#features"><i class="fas fa-star"></i> Recursos</a>
+        <a href="diary.html"><i class="fas fa-book"></i> Meu Diário</a>
+        <a href="club.html"><i class="fas fa-users"></i> Gerenciar Clube</a>
+        <a href="index.html#backup"><i class="fas fa-cloud"></i> Backups</a>
+        <button class="btn primary" id="loginBtn"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Gestão Acadêmica Personalizada</h1>
+          <p>
+            Plataforma para gerenciar eventos de clubes, disciplinas eletivas, e um diário pessoal digital.
+            Acesso por RA, data de nascimento ou senha. Backups automáticos e manuais — nuvem ou local.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn secondary"><i class="fas fa-eye"></i> Ver Recursos</a>
+            <button class="btn primary" id="openRegister"><i class="fas fa-user-plus"></i> Criar Conta</button>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>Acesso rápido</h3>
+          <p>Entre e comece a organizar seus clubes, eventos e anotações.</p>
+          <button class="btn outline" id="quickLogin"><i class="fas fa-bolt"></i> Login Rápido</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="container features">
+      <h2><i class="fas fa-cogs"></i> Funcionalidades</h2>
+      <div class="grid features-grid">
+        <article class="card">
+          <h3><i class="fas fa-calendar-alt"></i> Eventos de Clube</h3>
+          <p>Criar, editar e publicar eventos com convites, local e calendário integrado.</p>
+        </article>
+
+        <article class="card">
+          <h3><i class="fas fa-graduation-cap"></i> Disciplinas Eletivas</h3>
+          <p>Centralize recursos, materiais e datas das disciplinas em que você está matriculado.</p>
+        </article>
+
+        <article class="card">
+          <h3><i class="fas fa-journal-whills"></i> Diário Pessoal</h3>
+          <p>Anotações, lembretes de provas, metas e cronogramas pessoais com sincronização.</p>
+        </article>
+
+        <article class="card">
+          <h3><i class="fas fa-shield-alt"></i> Backups</h3>
+          <p>Backup automático/manual: nuvem ou download local para garantir segurança dos dados.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="diary" class="container section-split">
+      <div class="split-left">
+        <h2><i class="fas fa-book-open"></i> Diário Pessoal Digital</h2>
+        <p>Registre anotações, datas importantes e lembretes. Busque por disciplina, data ou tag.</p>
+        <ul class="list">
+          <li><i class="fas fa-pencil-alt"></i> Notas rápidas e editor rico</li>
+          <li><i class="fas fa-bell"></i> Lembretes com notificações</li>
+          <li><i class="fas fa-download"></i> Exportação em PDF/JSON</li>
+        </ul>
+        <a class="btn secondary" href="#diary"><i class="fas fa-external-link-alt"></i> Abrir Diário</a>
+      </div>
+      <div class="split-right">
+        <div class="mock-diary">
+          <h4><i class="fas fa-exclamation-triangle"></i> Próxima prova</h4>
+          <p><strong>Matemática</strong> — 05/09/2025</p>
+          <p>Rever capítulo 3 e exercícios das listas 1 e 2.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="clubs" class="container">
+      <h2><i class="fas fa-users-cog"></i> Diário de Clube</h2>
+      <p>Registre reuniões, atas, fotos, metas e indicadores de impacto social em um espaço colaborativo.</p>
+      <div class="grid clubs-grid">
+        <div class="card">
+          <h3><i class="fas fa-project-diagram"></i> Gerenciar Clube</h3>
+          <p>Crie projetos sociais, atribua papéis e controle metas.</p>
+        </div>
+        <div class="card">
+          <h3><i class="fas fa-clipboard-list"></i> Atas & Planejamento</h3>
+          <p>Registre atas de reunião e acompanhe planejamento e pendências.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="backup" class="container">
+      <h2><i class="fas fa-database"></i> Backups e Segurança</h2>
+      <p>Programação de backups automáticos, criptografia básica, e opções de download local.</p>
+      <div class="backup-actions">
+        <button class="btn outline" data-action="backup-manual"><i class="fas fa-save"></i> Fazer Backup Manual</button>
+        <button class="btn secondary" data-action="backup-auto"><i class="fas fa-cog"></i> Configurar Backups Automáticos</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Diário de Clube</strong>
+        <p>Plataforma acadêmica para gestão de estudantes e clubes.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#features"><i class="fas fa-star"></i> Recursos</a>
+        <a href="#clubs"><i class="fas fa-users"></i> Clubes</a>
+        <a href="#backup"><i class="fas fa-cloud"></i> Backups</a>
+      </nav>
+      <small>© 2025 Instituição • Todos os direitos reservados</small>
+    </div>
+  </footer>
+
+  <!-- Login Modal (simples) -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Fechar">&times;</button>
+      <h3 id="modalTitle">Entrar na Plataforma</h3>
+      <form class="login-form" id="loginForm">
+        <label>RA
+          <input type="text" name="ra" placeholder="Digite seu RA" required />
+        </label>
+        <label>Data de Nascimento
+          <input type="date" name="dob" />
+        </label>
+        <label>Senha
+          <input type="password" name="password" placeholder="Senha (opcional)" />
+        </label>
+        <div class="form-actions">
+          <button class="btn primary" type="submit"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+          <button class="btn outline" type="button" id="forgot"><i class="fas fa-question-circle"></i> Esqueci</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Register Modal (adicionado) -->
+  <div id="registerModal" class="modal" aria-hidden="true" style="display:none">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="registerTitle">
+      <button class="modal-close" id="closeRegister" aria-label="Fechar">&times;</button>
+      <h3 id="registerTitle">Criar Conta</h3>
+      <form id="registerForm" class="login-form">
+        <label>Nome
+          <input type="text" name="name" placeholder="Nome completo" required />
+        </label>
+        <label>RA
+          <input type="text" name="ra" placeholder="Digite seu RA" required />
+        </label>
+        <label>Data de Nascimento
+          <input type="date" name="dob" />
+        </label>
+        <label>Senha
+          <input type="password" name="password" placeholder="Senha (opcional)" />
+        </label>
+        <div class="form-actions">
+          <button class="btn primary" type="submit"><i class="fas fa-user-plus"></i> Criar Conta</button>
+          <button class="btn outline" type="button" id="cancelRegister"><i class="fas fa-times"></i> Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- backup import helper -->
+  <input id="backupImportInput" type="file" accept="application/json" style="display:none" />
+
+  <script src="scripts.js"></script>
+
+  <!-- Script pequeno para abrir o modal de cadastro e enviar (colocado após scripts.js) -->
+  <script>
+    (function(){
+      const apiBase = location.hostname === 'localhost' ? 'http://localhost:3000/api' : '/api';
+
+      // abrir modal de registro
+      document.getElementById('openRegister')?.addEventListener('click', () => {
+        const m = document.getElementById('registerModal');
+        if (!m) return;
+        m.style.display = 'flex';
+        m.setAttribute('aria-hidden','false');
+      });
+
+      // fechar / cancelar registro
+      document.getElementById('closeRegister')?.addEventListener('click', () => {
+        const m = document.getElementById('registerModal');
+        if (!m) return;
+        m.style.display = 'none';
+        m.setAttribute('aria-hidden','true');
+      });
+      document.getElementById('cancelRegister')?.addEventListener('click', () => {
+        document.getElementById('closeRegister')?.click();
+      });
+
+      // enviar cadastro
+      document.getElementById('registerForm')?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const f = e.target;
+        const name = (f.name.value || '').trim();
+        const ra = (f.ra.value || '').trim();
+        const dob = f.dob.value || '';
+        const password = f.password.value || '';
+
+        if (!name || !ra) {
+          alert('Nome e RA são obrigatórios.');
+          return;
+        }
+
+        // Tentativa de criar/registrar via API
+        try {
+          const res = await fetch(apiBase + '/auth/register', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ra, dob, name, password })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            // armazena nome localmente (API exemplo não recebe name)
+            const user = Object.assign(data.user || {}, { name });
+            localStorage.setItem('kk_user', JSON.stringify(user));
+            if (data.token) localStorage.setItem('kk_token', data.token);
+            alert('Conta criada e login realizado.');
+            document.getElementById('closeRegister')?.click();
+            if (window.refreshUIAfterLogin) window.refreshUIAfterLogin();
+            return;
+          }
+        } catch (err) {
+          console.warn('API de registro não disponível, fallback local.', err);
+        }
+
+        // fallback local: salvar usuário em localStorage
+        const userLocal = { id: 'u_' + Date.now(), name, ra, dob };
+        localStorage.setItem('kk_user', JSON.stringify(userLocal));
+        alert('Conta criada localmente (offline).');
+        document.getElementById('closeRegister')?.click();
+        if (window.refreshUIAfterLogin) window.refreshUIAfterLogin();
+      });
+
+      // ————— Quick Login —————
+      // Abre o modal de login (#modal). Se não existir, cria um modal mínimo dinamicamente.
+      function openLoginModal() {
+        let m = document.getElementById('modal');
+        if (!m) {
+          m = document.createElement('div');
+          m.id = 'modal';
+          m.className = 'modal';
+          m.setAttribute('aria-hidden','false');
+          m.innerHTML = `
+            <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+              <button class="modal-close" id="closeModalDynamic" aria-label="Fechar">&times;</button>
+              <h3 id="modalTitle">Entrar na Plataforma</h3>
+              <form class="login-form" id="loginFormDynamic">
+                <label>RA
+                  <input type="text" name="ra" placeholder="Digite seu RA" required />
+                </label>
+                <label>Data de Nascimento
+                  <input type="date" name="dob" />
+                </label>
+                <label>Senha
+                  <input type="password" name="password" placeholder="Senha (opcional)" />
+                </label>
+                <div class="form-actions">
+                  <button class="btn primary" type="submit">Entrar</button>
+                  <button class="btn outline" type="button" id="forgotDynamic">Esqueci</button>
+                </div>
+              </form>
+            </div>`;
+          document.body.appendChild(m);
+
+          // close handler for dynamic modal
+          document.getElementById('closeModalDynamic')?.addEventListener('click', () => {
+            m.style.display = 'none'; m.setAttribute('aria-hidden','true');
+          });
+
+          // submit handler: reuse same logic as scripts.js auth if present, else fallback local
+          document.getElementById('loginFormDynamic')?.addEventListener('submit', async (ev) => {
+            ev.preventDefault();
+            const form = ev.target;
+            const ra = (form.ra?.value || '').trim();
+            const dob = form.dob?.value;
+            const password = form.password?.value || '';
+
+            if (!ra && !dob) { alert('Informe RA ou data de nascimento para entrar.'); return; }
+            try {
+              const res = await fetch(apiBase + '/auth/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ra, dob, password })
+              });
+              if (res.ok) {
+                const data = await res.json();
+                localStorage.setItem('kk_user', JSON.stringify(data.user));
+                if (data.token) localStorage.setItem('kk_token', data.token);
+                alert('Login realizado via API.');
+                m.style.display = 'none'; m.setAttribute('aria-hidden','true');
+                if (window.refreshUIAfterLogin) window.refreshUIAfterLogin();
+                return;
+              }
+            } catch (err) {
+              console.warn('API auth falhou, fallback para localStorage', err);
+            }
+            // fallback
+            localStorage.setItem('kk_user', JSON.stringify({ ra: ra || null, dob: dob || null }));
+            alert('Login simulado (offline).');
+            m.style.display = 'none'; m.setAttribute('aria-hidden','true');
+            if (window.refreshUIAfterLogin) window.refreshUIAfterLogin();
+          });
+        } else {
+          m.style.display = 'flex';
+          m.setAttribute('aria-hidden','false');
+        }
+        // focus RA field if present
+        setTimeout(()=> {
+          const input = m.querySelector('input[name="ra"]');
+          input?.focus();
+        }, 60);
+      }
+
+      // Attache quickLogin button
+      document.getElementById('quickLogin')?.addEventListener('click', () => {
+        openLoginModal();
+      });
+
+      // Também assegura que o botão "Entrar" do header abra o modal (compatibilidade)
+      document.getElementById('loginBtn')?.addEventListener('click', () => {
+        openLoginModal();
+      });
+    })();
+  </script>
+</body>
+</html>

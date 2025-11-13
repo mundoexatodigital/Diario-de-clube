@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "id": "u_1758234118908",
+      "ra": "413112",
+      "dob": "2002-12-12",
+      "name": "Legoshi"
+    },
+    {
+      "id": "u_1761070742976_75irt",
+      "ra": "4555",
+      "dob": "2000-12-12",
+      "name": "Paru",
+      "password": "",
+      "createdAt": "2025-10-21T18:19:02.976Z"
+    },
+    {
+      "id": "u_1761071161733_5wxjv",
+      "ra": "2004",
+      "dob": "1200-12-12",
+      "name": "itagaki",
+      "password": "",
+      "createdAt": "2025-10-21T18:26:01.733Z"
+    },
+    {
+      "id": "u_1761071796654_n5cm0",
+      "ra": "1234",
+      "dob": "1111-11-11",
+      "name": "pipi",
+      "password": "",
+      "createdAt": "2025-10-21T18:36:36.654Z"
+    },
+    {
+      "id": "u_1761682568387_sej6t",
+      "ra": "0001111",
+      "dob": "2005-05-14",
+      "name": "Pedroviski",
+      "password": "123456",
+      "createdAt": "2025-10-28T20:16:08.387Z"
+    }
+  ],
+  "diary": [
+    {
+      "id": "e_1761775792079",
+      "title": "Experiment",
+      "date": "1111-11-11",
+      "content": "Lain",
+      "tags": [
+        "teste 3"
+      ],
+      "attachments": [],
+      "userId": "u_1761070742976_75irt"
+    },
+    {
+      "id": "e_1761775756252",
+      "title": "Experiment",
+      "date": "1111-11-11",
+      "content": "Lain",
+      "tags": [
+        "teste 2"
+      ],
+      "attachments": [],
+      "userId": "u_1761070742976_75irt"
+    },
+    {
+      "id": "e_1761775731821",
+      "title": "Experiment",
+      "date": "1111-11-11",
+      "content": "Lain",
+      "tags": [
+        "teste 1"
+      ],
+      "attachments": [],
+      "userId": "u_1761070742976_75irt"
+    }
+  ],
+  "clubs": [
+    {
+      "id": "c_1761775612290",
+      "name": "Experiment",
+      "description": "Lain",
+      "members": [
+        {
+          "id": "u_1761070742976_75irt",
+          "name": "Paru",
+          "role": "Líder",
+          "addedAt": "2025-10-29T22:06:52.282Z"
+        },
+        {
+          "id": "u_1758234118908",
+          "name": "Legoshi",
+          "role": "Membro",
+          "addedAt": "2025-10-29T22:08:15.346Z"
+        }
+      ],
+      "meetings": [],
+      "media": [],
+      "indicators": [],
+      "userId": "u_1761070742976_75irt"
+    }
+  ]
+}
